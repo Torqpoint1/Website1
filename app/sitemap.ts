@@ -18,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/journal/', priority: 0.7 },
     { path: '/about/', priority: 0.7 },
     { path: '/contact/', priority: 0.8 },
+    { path: '/privacy/', priority: 0.3 },
+    { path: '/terms/', priority: 0.3 },
   ].map(({ path, priority }) => ({
     url: `${BASE_URL}${path}`,
     lastModified: new Date(),

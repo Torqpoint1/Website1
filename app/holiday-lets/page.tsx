@@ -6,8 +6,8 @@ import { LarkfieldAssets } from '@/components/work-assets/LarkfieldAssets';
 import { pageMetadata } from '@/lib/seo';
 import styles from './page.module.css';
 
-/* TODO: swap for a real scheduling link (Calendly / Cal.com / Google) when
-   one exists. Until then the call CTA goes to the contact form, pre-tagged. */
+/* Call CTAs point to the contact form, pre-tagged for holiday lets.
+   Replace with a scheduling URL to switch every "Book a call" at once. */
 const BOOKING_HREF = '/contact/?interest=holiday-lets';
 
 export const metadata: Metadata = pageMetadata({
