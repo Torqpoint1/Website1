@@ -3,7 +3,7 @@ import { ScrollReveal } from '@/components/ScrollReveal';
 import { LightString } from '@/components/festive/FestiveDecor';
 import styles from './WhoItsFor.module.css';
 
-const SECTORS = ['Trades & building', 'Interiors & design', 'Hospitality & events', 'Retail & salons', 'Professional services', 'Landscaping'];
+const SECTORS = ['Holiday lets & hospitality', 'Interiors & design', 'Professional services', 'Retail & salons'];
 
 const SIGNALS = [
   { big: 'Established', small: 'past the just-starting-out stage' },
@@ -30,9 +30,9 @@ export function WhoItsFor({ index }: { index?: string }) {
             </h2>
             <p className={styles.lead}>
               Gloucestershire businesses that take pride in what they do and want more
-              people to see it — trades and builders, interiors and design studios,
-              hospitality and events, shops, salons and professional services, right
-              across the county and the Cotswolds.
+              people to see it — holiday lets and hospitality, interiors and design
+              studios, professional services, and shops and salons, right across the
+              county and the Cotswolds.
             </p>
             <ul className={styles.trades} aria-label="Who we work with">
               {SECTORS.map(t => (

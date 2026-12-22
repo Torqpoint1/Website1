@@ -34,7 +34,7 @@ They sent us the photos from their phone and a few voice notes about the build. 
 
 - A written case study prospects can be sent before they commit
 - A six-slide carousel built to be scrolled and saved
-- A feature section for the new site, so the staircase keeps selling for years
+- A feature section for the new site, so the staircase stays on show for years
 
 ### Sample — the case study opening
 
@@ -62,6 +62,6 @@ They sent us the photos from their phone and a few voice notes about the build. 
 
 ## Why it works
 
-The whole pitch for a maker like Ashcroft is the craft is worth the price. You can't argue someone into believing that — you have to show it, in close-up, in their own words. One project, written up properly, becomes the thing that wins the next three.
+The whole pitch for a maker like Ashcroft is the craft is worth the price. You can't argue someone into believing that — you have to show it, in close-up, in their own words. So the next time someone asks to see their work, there's something considered to send — not three blurry photos gone by lunchtime.
 
 *Ashcroft Joinery is a concept project created to show how we'd turn a real joinery business's work into content. The craft standard described is the kind we build around.*

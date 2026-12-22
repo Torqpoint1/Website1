@@ -16,7 +16,7 @@ services:
   - "Website design & build"
   - "Social posts"
   - "Profiles & setup"
-summary: "A Cheltenham townhouse reworked room by room — the kind of finished interior that wins the next client, if it's presented as carefully as it was designed. We built the portfolio piece, the social set and a site to hold them."
+summary: "A Cheltenham townhouse reworked room by room — the kind of finished interior worth presenting as carefully as it was designed. We built the portfolio piece, the social set and a site to hold them."
 ---
 
 ## The project
@@ -31,7 +31,7 @@ For an interior designer, the finished room is the sales pitch. But beautiful wo
 
 We took her project photos and the thinking behind the scheme, and turned it into a properly presented body of work — the thing a high-end client needs to see before they trust someone with their home.
 
-- A written case study — the design story, not just the photos, framed to win considered clients
+- A written case study — the design story, not just the photos, framed for considered clients
 - A curated social set in her brand, built to look intentional on the grid, not scattered
 - A portfolio site that holds the work the way a gallery holds a painting
 - Profiles tidied and set up so every place a client lands says the same, consistent thing
@@ -58,6 +58,6 @@ We took her project photos and the thinking behind the scheme, and turned it int
 
 ## Why it works
 
-High-end interiors are sold on taste and trust, and both are communicated through presentation. A designer's content has to be as considered as their rooms — anything less undercuts the work. One project, presented properly, becomes the reason the next client picks up the phone.
+High-end interiors are sold on taste and trust, and both are communicated through presentation. A designer's content has to be as considered as their rooms — anything less undercuts the work. This is one project, presented with the same care as the design behind it.
 
-*Maeve Clarke Interiors is a concept project created to show how we'd present a real interior designer's work to win considered clients.*
+*Maeve Clarke Interiors is a concept project created to show how we'd present a real interior designer's work, to a standard that matches it.*

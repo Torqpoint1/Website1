@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/pricing/', priority: 0.9 },
     { path: '/marketing-agency-gloucestershire/', priority: 0.9 },
     { path: '/services/', priority: 0.9 },
+    { path: '/holiday-lets/', priority: 0.9 },
     { path: '/work/', priority: 0.8 },
     { path: '/journal/', priority: 0.7 },
     { path: '/about/', priority: 0.7 },

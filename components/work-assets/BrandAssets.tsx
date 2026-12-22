@@ -3,6 +3,7 @@ import { FoxgloveAssets } from './FoxgloveAssets';
 import { MaeveAssets } from './MaeveAssets';
 import { FieldhouseAssets } from './FieldhouseAssets';
 import { CartshedAssets } from './CartshedAssets';
+import { LarkfieldAssets } from './LarkfieldAssets';
 import { AshcroftAssets } from './AshcroftAssets';
 import { MarshValeAssets } from './MarshValeAssets';
 import { JobStoryAssets } from './JobStoryAssets';
@@ -19,6 +20,8 @@ export function BrandAssets({ post }: { post: Post }) {
       return <FieldhouseAssets post={post} />;
     case 'the-old-cartshed-holiday-let':
       return <CartshedAssets post={post} />;
+    case 'larkfield-cottages-cotswold-collection':
+      return <LarkfieldAssets post={post} />;
     case 'ashcroft-joinery-oak-staircase':
       return <AshcroftAssets post={post} />;
     case 'marsh-vale-bathrooms-wet-room':

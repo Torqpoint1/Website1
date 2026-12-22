@@ -70,7 +70,7 @@ export default function ServicesPage() {
             </p>
             <h1 className={styles.pageTitle}>
               Two things to buy.{' '}
-              <span className={styles.ink}>Both priced up front.</span>
+              <span className={styles.ink}>Two ways to work together.</span>
             </h1>
             <p className={styles.pageIntro}>
               A Job Story turns one finished job into proof you keep. Engine does it every
@@ -93,6 +93,10 @@ export default function ServicesPage() {
               Paying a directory for leads?{' '}
               <Link href="/pricing/#compare" className={styles.menuHintLink}>
                 See how it compares
+              </Link>
+              . Run holiday lets?{' '}
+              <Link href="/holiday-lets/" className={styles.menuHintLink}>
+                There&rsquo;s a package for direct bookings
               </Link>
               .
             </p>

@@ -22,7 +22,7 @@ const cards: Card[] = [
     w: 272,
     render: () => (
       <>
-        <p className={`${styles.serifTitle} font-serif`}>Leckhampton wet room, strip-out to handover.</p>
+        <p className={`${styles.serifTitle} font-serif`}>A Cheltenham townhouse, reworked room by room.</p>
         <div className={styles.lines}>
           <span className={styles.lineWide} />
           <span className={styles.lineWide} />
@@ -54,7 +54,7 @@ const cards: Card[] = [
       <>
         <p className={styles.subject}>
           <span className={styles.subjectLabel}>Update · Cheltenham</span>
-          Just finished: a walk-in wet room in Leckhampton.
+          Just finished: the ground floor of a Regency townhouse.
         </p>
         <div className={styles.photoSm} />
       </>

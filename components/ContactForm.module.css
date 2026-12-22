@@ -126,3 +126,19 @@
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+
+/* Required-field markers */
+.legend {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+.req {
+  color: var(--forge);
+  font-weight: 700;
+}
+.optional {
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 0.9em;
+}

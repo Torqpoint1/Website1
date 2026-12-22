@@ -42,10 +42,14 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPost('work', params.slug);
   if (!post) return {};
+  const base = [post.client, post.sector].filter(Boolean).join(' — ') || post.title;
+  const descBase = post.summary ?? post.excerpt ?? '';
   return pageMetadata({
     path: `/work/${params.slug}/`,
-    title: [post.client, post.sector].filter(Boolean).join(' — ') || post.title,
-    description: post.summary ?? post.excerpt,
+    title: post.concept ? `${base} (concept project)` : base,
+    description: post.concept
+      ? `Concept project — an invented business shown to demonstrate the standard of work. ${descBase}`.trim()
+      : descBase,
     og: 'work',
     image: post.coverImage,
   });

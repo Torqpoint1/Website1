@@ -53,6 +53,7 @@ export function Footer() {
               <ul className={styles.colLinks}>
                 {[
                   { href: '/services', label: 'Services' },
+                  { href: '/holiday-lets', label: 'Holiday lets' },
                   { href: '/pricing', label: 'Pricing' },
                   { href: '/work', label: 'Work' },
                   { href: '/journal', label: 'Journal' },

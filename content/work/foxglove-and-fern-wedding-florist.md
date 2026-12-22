@@ -1,6 +1,6 @@
 ---
 archived: true
-title: "One wedding. A whole season's worth of bookings."
+title: "One wedding, written up into a season's worth of content."
 client: "Foxglove & Fern"
 sector: "Wedding & event florist"
 location: "Cirencester, Gloucestershire"
@@ -16,12 +16,12 @@ services:
   - "Case studies"
   - "Social posts"
   - "Profiles & setup"
-summary: "A single Cotswold wedding's flowers — the kind of work that books out a whole season if it's shown off properly. We turned one day into a case study, a carousel and a profile that does the selling."
+summary: "A single Cotswold wedding's flowers — the kind of work worth showing off properly. We turned one day into a case study, a carousel and a set-up profile."
 ---
 
 ## The project
 
-Foxglove & Fern dressed a marquee wedding outside Cirencester — a ceremony arch, fifteen tablescapes, bouquets and buttonholes, all in a loose, garden-gathered style. A full day's work, gone by the next morning. The kind of thing that should book the next ten weddings — and usually books none, because nobody writes it up.
+Foxglove & Fern dressed a marquee wedding outside Cirencester — a ceremony arch, fifteen tablescapes, bouquets and buttonholes, all in a loose, garden-gathered style. A full day's work, gone by the next morning. The kind of work couples choose a florist on — and usually never seen, because nobody writes it up.
 
 ## The problem
 
@@ -29,7 +29,7 @@ Wedding flowers are the definition of fleeting: weeks of planning, one perfect d
 
 ## What we did
 
-We treated one wedding as what it actually is: a season's worth of marketing material. From the photos and a few notes about the brief, we built the assets that turn one booking into the next.
+We treated one wedding as what it actually is: a season's worth of marketing material. From the photos and a few notes about the brief, we built the assets that show one wedding to the next couple.
 
 - A written case study — the story of the day, the flowers and the brief, ready to send to enquiring couples
 - A carousel built for the way couples actually browse florists on Instagram — saved, shared, sent to the group chat
@@ -57,6 +57,6 @@ We treated one wedding as what it actually is: a season's worth of marketing mat
 
 ## Why it works
 
-Couples book the florist whose previous weddings they can see and fall for. A florist's marketing is just their past work, presented well and put where couples are looking. One wedding, written up and shown off properly, is the most persuasive advert for the next.
+Couples book the florist whose previous weddings they can see and fall for. A florist's marketing is just their past work, presented well and put where couples are looking. This is one wedding, written up and shown off properly.
 
-*Foxglove & Fern is a concept project created to show how we'd turn a real florist's wedding work into bookings.*
+*Foxglove & Fern is a concept project created to show how we'd turn a real florist's wedding work into content.*

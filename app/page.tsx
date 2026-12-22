@@ -1,9 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Hero } from '@/components/Hero';
-import { Marquee } from '@/components/Marquee';
 import { ServiceShowcase } from '@/components/ServiceShowcase';
-import { WorkStack, type Study } from '@/components/WorkStack';
 import { PageDecor } from '@/components/PageDecor';
 import { ScrollReveal } from '@/components/ScrollReveal';
 import { FaqAccordion } from '@/components/services/Faq';
@@ -11,22 +9,32 @@ import { ProductCards } from '@/components/offer/ProductCards';
 import { WhoItsFor } from '@/components/offer/WhoItsFor';
 import { Testimonials } from '@/components/Testimonials';
 import { getAllPosts } from '@/lib/content';
-import { CapabilityGrid } from '@/components/offer/CapabilityGrid';
-import { InstagramCta } from '@/components/InstagramCta';
-import { LightString } from '@/components/festive/FestiveDecor';
+import { Picture } from '@/components/Picture';
+import { WorkPlaceholder } from '@/components/WorkPlaceholder';
 import { pageMetadata, SITE_DESCRIPTION } from '@/lib/seo';
-
-/* Per-brand card background + photo tint for the Selected work stack. */
-const BRAND_TINT: Record<string, { bg: string; tint: string }> = {
-  'maeve-clarke-interiors-townhouse':       { bg: '#F1EEE4', tint: 'rgba(96,104,78,.18)' },
-  'fieldhouse-landscapes-cotswold-garden':  { bg: '#EEF0E6', tint: 'rgba(58,92,52,.22)' },
-  'marsh-vale-bathrooms-wet-room':          { bg: '#EAEEF0', tint: 'rgba(52,82,96,.20)' },
-  'ashcroft-joinery-oak-staircase':         { bg: '#F2ECE2', tint: 'rgba(120,86,52,.20)' },
-  'hollins-webb-kitchens-cottage-kitchen':  { bg: '#EDF0E8', tint: 'rgba(84,104,80,.20)' },
-  'severn-slate-roofing-victorian-reroof':  { bg: '#ECEDEF', tint: 'rgba(60,66,78,.20)' },
-  'cleeve-build-rear-extension':            { bg: '#F1EEE8', tint: 'rgba(96,92,84,.18)' },
-};
 import styles from './page.module.css';
+
+/* The three services featured on the homepage; full list lives on /services. */
+const HOME_SERVICES = [
+  {
+    slug: 'website-design-build',
+    name: 'Website design & build',
+    desc: 'A fast, well-built site you own — the place every other bit of content points back to.',
+  },
+  {
+    slug: 'email-newsletters',
+    name: 'Email & newsletters',
+    desc: 'The one channel you own outright. A single send or a regular newsletter, written and ready to go.',
+  },
+  {
+    slug: 'case-studies',
+    name: 'Case studies',
+    desc: 'One finished job, written up properly — the proof a customer reads before they choose you.',
+  },
+];
+
+/* The two concept projects featured on the homepage. */
+const HOME_WORK_SLUGS = ['maeve-clarke-interiors-townhouse', 'larkfield-cottages-cotswold-collection'];
 
 export const metadata: Metadata = pageMetadata({
   path: '/',
@@ -73,7 +81,7 @@ const steps = [
 const faqs = [
   {
     q: 'Who do you work with?',
-    a: 'All sorts of Gloucestershire businesses that do work worth showing — trades and home-improvement firms, interior and design studios, hospitality and events, shops, salons and professional services. The common thread is simple: you do good work, and most of it never gets seen by the next customer. If your business runs on reputation and repeat work, this is built for you.',
+    a: 'All sorts of Gloucestershire businesses that do work worth showing — holiday lets and hospitality, interior and design studios, professional services, and shops and salons. The common thread is simple: you do good work, and most of it never gets seen by the next customer. If your business runs on reputation and repeat work, this is built for you.',
   },
   {
     q: 'What does it cost?',
@@ -81,7 +89,7 @@ const faqs = [
   },
   {
     q: 'How is this different from a directory or lead platform?',
-    a: 'Directory and lead-generation platforms — Checkatrade, MyBuilder, Bark and their equivalents in other industries — put you in a list alongside your competitors and often sell the same enquiry to several businesses at once. You pay whether you win the work or not, and if you stop paying you’re left with nothing. We build things you keep — a case study, photographs, a page on your own site, a Google profile that ranks. Stop paying us and all of it is still yours.',
+    a: 'Directory and lead-generation platforms put you in a list alongside your competitors and often sell the same enquiry to several businesses at once. You pay whether you win the work or not, and if you stop paying you’re left with nothing. We build things you keep — a case study, photographs, a page on your own site, a Google profile that ranks. Stop paying us and all of it is still yours.',
   },
   {
     q: 'Do I need to organise a photo shoot or take time out to do this?',
@@ -108,34 +116,10 @@ const faqJsonLd = {
 };
 
 export default function HomePage() {
-  /* Trade studies lead; the adjacent interiors study sits last. */
-  const TRADE_FIRST = [
-    'marsh-vale-bathrooms-wet-room',
-    'hollins-webb-kitchens-cottage-kitchen',
-    'fieldhouse-landscapes-cotswold-garden',
-    'severn-slate-roofing-victorian-reroof',
-    'ashcroft-joinery-oak-staircase',
-    'cleeve-build-rear-extension',
-  ];
-  const rank = (slug: string) => (TRADE_FIRST.includes(slug) ? TRADE_FIRST.indexOf(slug) : TRADE_FIRST.length);
-  const studies: Study[] = getAllPosts('work')
-    .filter(p => !p.archived)
-    .sort((a, b) => rank(a.slug) - rank(b.slug))
-    .map(p => {
-    const town = p.location ? p.location.split(',')[0].trim() : '';
-    return {
-      slug: p.slug,
-      brand: p.client ?? p.title,
-      cat: [p.sector, town].filter(Boolean).join(' · '),
-      headline: p.title,
-      body: p.summary ?? '',
-      image: p.coverImage,
-      sampleHref: `/work/${p.slug}/`,
-      bg: BRAND_TINT[p.slug]?.bg ?? '#F3EFE7',
-      tint: BRAND_TINT[p.slug]?.tint ?? 'rgba(26,23,20,.12)',
-      isConcept: p.concept,
-    };
-  });
+  const allWork = getAllPosts('work').filter(p => !p.archived);
+  const selectedWork = HOME_WORK_SLUGS
+    .map(slug => allWork.find(p => p.slug === slug))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
   return (
     <div className={styles.page}>
@@ -147,9 +131,6 @@ export default function HomePage() {
 
       {/* ── Pinned scroll-through: what your work becomes ──── */}
       <ServiceShowcase />
-
-      {/* ── Deliverables marquee ──────────────────────────── */}
-      <Marquee />
 
       {/* ── What We Do ────────────────────────────────────── */}
       <section className={`section ${styles.whatWeDo}`} aria-labelledby="what-heading">
@@ -175,7 +156,6 @@ export default function HomePage() {
           <ScrollReveal className={styles.serviceGrid} stagger direction="scale">
             {services.map(({ name, desc }, i) => (
               <article key={name} className={`card ${styles.serviceCard}`}>
-                <LightString className={styles.cardLights} units={4} seed={i + 1} wire="rgba(40,30,22,0.3)" tones={['forge', 'red', 'gold', 'green']} />
                 <div className={styles.cardTop}>
                   <div className={styles.cardMarker} aria-hidden="true">
                     <span className="point point--md" />
@@ -190,15 +170,23 @@ export default function HomePage() {
             ))}
           </ScrollReveal>
 
-          {/* Clickable shortcut into the capability pages behind the products */}
+          {/* Three headline services; the rest live on /services */}
           <div className={styles.serviceLinks}>
             <ScrollReveal className={styles.serviceLinksHead} stagger direction="left">
-              <h3 className={styles.serviceLinksTitle}>What goes into it</h3>
+              <h3 className={styles.serviceLinksTitle}>Three ways we help</h3>
               <Link href="/services" className={styles.serviceLinksAll}>
                 See everything we do <span aria-hidden="true">→</span>
               </Link>
             </ScrollReveal>
-            <CapabilityGrid />
+            <ScrollReveal className={styles.homeServices} stagger direction="scale">
+              {HOME_SERVICES.map(s => (
+                <Link key={s.slug} href={`/services/${s.slug}/`} className={`card ${styles.homeServiceCard}`}>
+                  <h4 className={styles.homeServiceName}>{s.name}</h4>
+                  <p className={styles.homeServiceDesc}>{s.desc}</p>
+                  <span className={styles.homeServiceLink} aria-hidden="true">See more →</span>
+                </Link>
+              ))}
+            </ScrollReveal>
           </div>
         </div>
       </section>
@@ -238,19 +226,68 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Selected work (overlapping card stack) ─────────── */}
-      {studies.length > 0 && (
-        <ScrollReveal>
-          <WorkStack items={studies} />
-        </ScrollReveal>
-      )}
+      {/* ── Selected work (two concept projects) ───────────── */}
+      {selectedWork.length > 0 && (
+        <section className={`section ${styles.selectedWork}`} aria-labelledby="work-heading">
+          <div className="container">
+            <ScrollReveal className="section-header" stagger direction="left">
+              <p className="index-label">
+                <span className="point point--sm" aria-hidden="true" />
+                Selected work
+              </p>
+              <h2 id="work-heading">
+                One finished job, <span className={styles.forge}>written up properly.</span>
+              </h2>
+              <p>
+                Concept projects, built to show the standard. The businesses are invented.
+              </p>
+            </ScrollReveal>
 
-      {/* ── Instagram promo ────────────────────────────────── */}
-      <InstagramCta />
+            <ScrollReveal className={styles.workGrid} stagger direction="scale">
+              {selectedWork.map(p => (
+                <Link key={p.slug} href={`/work/${p.slug}/`} className={`card ${styles.workCard}`}>
+                  <div className={styles.workCover}>
+                    {p.concept && <span className={styles.workBadge}>Concept</span>}
+                    {p.coverImage ? (
+                      <Picture
+                        src={p.coverImage}
+                        alt={[p.client, p.sector].filter(Boolean).join(' — ')}
+                        className={styles.workCoverImg}
+                        loading="lazy"
+                      />
+                    ) : (
+                      <WorkPlaceholder label={p.client ?? p.title} />
+                    )}
+                  </div>
+                  <div className={styles.workBody}>
+                    {p.client && (
+                      <p className="eyebrow">
+                        <span className="point point--sm" aria-hidden="true" />
+                        {p.client}
+                      </p>
+                    )}
+                    {(p.sector || p.location) && (
+                      <p className={styles.workMeta}>{[p.sector, p.location].filter(Boolean).join(' · ')}</p>
+                    )}
+                    <h3 className={styles.workTitle}>{p.title}</h3>
+                    {p.summary && <p className={styles.workSummary}>{p.summary}</p>}
+                    <span className={styles.workLink} aria-hidden="true">See the sample →</span>
+                  </div>
+                </Link>
+              ))}
+            </ScrollReveal>
+
+            <ScrollReveal>
+              <Link href="/work/" className={styles.workAll}>
+                See all work <span aria-hidden="true">→</span>
+              </Link>
+            </ScrollReveal>
+          </div>
+        </section>
+      )}
 
       {/* ── How It Works (dark band) ───────────────────────── */}
       <section className={styles.howItWorks} aria-labelledby="how-heading">
-        <LightString units={18} />
         <div className="container">
           <ScrollReveal stagger direction="left">
             <p className="index-label" style={{ color: 'var(--dark-eyebrow)' }}>
@@ -308,7 +345,6 @@ export default function HomePage() {
 
       {/* ── CTA Band ──────────────────────────────────────── */}
       <section className={`cta-band cta-band--forge`} aria-label="Call to action">
-        <LightString units={18} wire="rgba(255,255,255,0.42)" tones={['cream', 'gold', 'cream']} />
         <div className="container">
           <ScrollReveal className="cta-band__inner" stagger direction="left">
             <p className="cta-band__statement">

@@ -34,7 +34,6 @@ export function ProductCards({ headingLevel = 'h3' }: { headingLevel?: 'h2' | 'h
             className={`${styles.card} ${featured ? styles.featured : ''}`}
             aria-labelledby={`product-${slug}`}
           >
-            {featured && <span className={styles.badge}>Best value</span>}
             <p className={styles.kind}>{featured ? 'Monthly' : 'One-off'}</p>
             <Heading id={`product-${slug}`} className={styles.name}>
               {p.name}

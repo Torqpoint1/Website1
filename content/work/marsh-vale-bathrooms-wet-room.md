@@ -1,5 +1,5 @@
 ---
-title: "A cramped ensuite, and the blog post that brings in the next ten."
+title: "A cramped ensuite, rebuilt as a wet room — and written up to be found."
 client: "Marsh & Vale Bathrooms"
 sector: "Bathroom design & installation"
 location: "Cheltenham, Gloucestershire"
@@ -15,7 +15,7 @@ services:
   - "Case studies"
   - "Blog articles"
   - "Email & newsletters"
-summary: "A cramped Cheltenham ensuite rebuilt as a walk-in wet room — turned into a case study, a blog that ranks and an email that keeps the referrals coming. One job, feeding the whole funnel."
+summary: "A cramped Cheltenham ensuite rebuilt as a walk-in wet room — turned into a case study, a blog article and an email to past customers. One job, three pieces of content."
 ---
 
 ## The project
@@ -31,7 +31,7 @@ Bathroom buyers don't decide on a whim — they research for weeks, on Google, l
 We used one real project to feed two things at once: proof, and search visibility.
 
 - A case study of the wet-room transformation — the asset a warm lead gets sent before they book
-- A blog article answering the questions every bathroom customer types into Google first — written properly, so it actually ranks
+- A blog article answering the questions every bathroom customer types into Google first — written around what people actually search for
 - An email to the existing customer list, where the next referral usually comes from
 
 ### Sample — the blog article
@@ -56,6 +56,6 @@ We used one real project to feed two things at once: proof, and search visibilit
 
 ## Why it works
 
-A bathroom is a researched, high-trust purchase. The blog gets Marsh & Vale found at the research stage; the case study earns the trust to book; the email keeps them in front of the people most likely to recommend them. One project, feeding the whole funnel.
+A bathroom is a researched, high-trust purchase. The blog answers what people search at the research stage; the case study shows the finished work in detail; the email keeps Marsh & Vale in front of past customers. One project, three jobs done.
 
-*Marsh & Vale Bathrooms is a concept project created to show how we'd turn a real installer's work into content that ranks and converts.*
+*Marsh & Vale Bathrooms is a concept project created to show how we'd turn a real installer's work into content that shows the job and answers what customers search for.*

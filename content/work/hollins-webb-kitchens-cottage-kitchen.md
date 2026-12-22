@@ -1,5 +1,5 @@
 ---
-title: "A tired cottage kitchen, and the three enquiries that followed it."
+title: "A tired cottage kitchen, rebuilt — and written up as a Job Story."
 client: "Hollins & Webb Kitchens"
 sector: "Kitchen design & fitting"
 location: "Tewkesbury, Gloucestershire"
@@ -12,7 +12,7 @@ services:
   - "Case studies"
   - "Social posts"
   - "Google Business posts"
-summary: "A dated galley kitchen in a Tewkesbury cottage, rebuilt in sage shaker with a butler sink — and written up as a Job Story that did the selling on the next three quotes."
+summary: "A dated galley kitchen in a Tewkesbury cottage, rebuilt in sage shaker with a butler sink — and written up as a Job Story: a case study, a before-and-after set, four social posts and a Google Business update."
 ---
 
 ## The job
@@ -47,6 +47,6 @@ The fitter took twelve photos across the job — before, at first fix, at handov
 
 ## Why it works
 
-A homeowner spending £15,000 on a kitchen wants to see one finished in detail before they trust anyone with theirs. Now, when Hollins & Webb are asked "can you send some examples?", they send a link — and the conversation stops being about who's cheapest.
+A homeowner spending £15,000 on a kitchen wants to see one finished in detail before they trust anyone with theirs. Now, when Hollins & Webb are asked "can you send some examples?", there's a link to send — a finished kitchen shown in detail, not three photos gone by lunchtime.
 
 *This is a concept project: the business is made up to show what a Job Story looks like. The thinking, writing and standard are exactly what you'd get.*

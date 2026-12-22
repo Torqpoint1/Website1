@@ -7,11 +7,12 @@ import styles from './ContactForm.module.css';
 
 type FormState = 'idle' | 'submitting' | 'success' | 'error';
 
-const TRADES = ['Trades & building', 'Interiors & design', 'Hospitality & events', 'Retail & salons', 'Professional services', 'Landscaping', 'Other'];
+const TRADES = ['Holiday lets', 'Interiors & design', 'Hospitality & events', 'Professional services', 'Retail & salons', 'Trades & building', 'Landscaping', 'Other'];
 
 const INTERESTS = [
   { value: 'One job written up (Job Story)', key: 'job-story' },
   { value: 'Monthly content (Engine)', key: 'engine' },
+  { value: 'Holiday lets — direct bookings', key: 'holiday-lets' },
   { value: 'Not sure yet', key: 'not-sure' },
 ];
 
@@ -113,32 +114,36 @@ export function ContactForm() {
       {/* Honeypot */}
       <input type="checkbox" name="botcheck" style={{ display: 'none' }} tabIndex={-1} aria-hidden="true" />
 
+      <p className={styles.legend}>
+        Fields marked <span className={styles.req} aria-hidden="true">*</span> are required.
+      </p>
+
       <div className={styles.fields}>
         <div className={styles.pair}>
           <div className="form-field">
-            <label htmlFor="name">Your name</label>
+            <label htmlFor="name">Your name <span className={styles.req} aria-hidden="true">*</span></label>
             <input type="text" id="name" name="name" autoComplete="name" required placeholder="Dave Harris" />
           </div>
           <div className="form-field">
-            <label htmlFor="business">Business name</label>
+            <label htmlFor="business">Business name <span className={styles.req} aria-hidden="true">*</span></label>
             <input type="text" id="business" name="business" autoComplete="organization" required placeholder="Harris Bathrooms Ltd" />
           </div>
         </div>
 
         <div className={styles.pair}>
           <div className="form-field">
-            <label htmlFor="phone">Phone</label>
+            <label htmlFor="phone">Phone <span className={styles.req} aria-hidden="true">*</span></label>
             <input type="tel" id="phone" name="phone" autoComplete="tel" inputMode="tel" required placeholder="07700 900000" />
           </div>
           <div className="form-field">
-            <label htmlFor="email">Email</label>
+            <label htmlFor="email">Email <span className={styles.req} aria-hidden="true">*</span></label>
             <input type="email" id="email" name="email" autoComplete="email" required placeholder="dave@harrisbathrooms.co.uk" />
           </div>
         </div>
 
         <div className={styles.pair}>
           <div className="form-field">
-            <label htmlFor="trade">What kind of business?</label>
+            <label htmlFor="trade">What kind of business? <span className={styles.req} aria-hidden="true">*</span></label>
             <div className={styles.selectWrap}>
               <select id="trade" name="trade" required defaultValue="">
                 <option value="" disabled>Choose your sector</option>
@@ -147,7 +152,7 @@ export function ContactForm() {
             </div>
           </div>
           <div className="form-field">
-            <label htmlFor="interest">What are you after?</label>
+            <label htmlFor="interest">What are you after? <span className={styles.req} aria-hidden="true">*</span></label>
             <div className={styles.selectWrap}>
               <select
                 id="interest"
@@ -164,7 +169,7 @@ export function ContactForm() {
         </div>
 
         <div className="form-field">
-          <label htmlFor="message">Tell us about the business</label>
+          <label htmlFor="message">Tell us about the business <span className={styles.req} aria-hidden="true">*</span></label>
           <textarea
             id="message"
             name="message"
@@ -174,7 +179,7 @@ export function ContactForm() {
         </div>
 
         <div className="form-field">
-          <label htmlFor="source">How did you hear about us?</label>
+          <label htmlFor="source">How did you hear about us? <span className={styles.optional}>(optional)</span></label>
           <div className={styles.selectWrap}>
             <select id="source" name="source" defaultValue="">
               <option value="">Choose one (optional)</option>

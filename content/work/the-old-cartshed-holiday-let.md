@@ -1,6 +1,6 @@
 ---
 archived: true
-title: "A beautiful barn nobody could find — turned into direct bookings."
+title: "A beautiful barn nobody could find — given content it owns."
 client: "The Old Cartshed"
 sector: "Luxury holiday let"
 location: "Near Stow-on-the-Wold, Gloucestershire"
@@ -16,7 +16,7 @@ services:
   - "Email & newsletters"
   - "Google Business posts"
   - "Blog articles"
-summary: "A stunning Cotswold barn conversion that relied entirely on booking sites and their commission. We built the content engine that fills the calendar directly — where every booking is worth more."
+summary: "A stunning Cotswold barn conversion that relied entirely on booking sites and their commission. We built the content it owns — social posts, guest emails and a local blog that support direct bookings."
 ---
 
 ## The project
@@ -29,7 +29,7 @@ A holiday let lives or dies on two things: being found, and being booked directl
 
 ## What we did
 
-We turned the property and its setting into a content engine designed to drive direct bookings — the ones with no commission skimmed off the top.
+We turned the property and its setting into content it owns — aimed at direct bookings, the ones with no commission skimmed off the top.
 
 - A steady stream of social posts that sell the feeling of the place, not just the rooms
 - A guest newsletter so past guests rebook direct instead of through a platform
@@ -62,4 +62,4 @@ We turned the property and its setting into a content engine designed to drive d
 
 For a holiday let, content isn't vanity — it's margin. Every guest you bring in directly is a guest you didn't pay commission on, and every past guest you keep in touch with is a rebooking you didn't have to win twice. The property was always the asset. We just made it findable, and made it theirs.
 
-*The Old Cartshed is a concept project created to show how we'd turn a real holiday let into a direct-booking engine.*
+*The Old Cartshed is a concept project created to show how we'd turn a real holiday let into content it owns.*

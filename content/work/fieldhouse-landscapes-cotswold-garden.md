@@ -1,5 +1,5 @@
 ---
-title: "An overgrown plot to a garden people ask about."
+title: "An overgrown plot to a finished Cotswold garden."
 client: "Fieldhouse Landscapes"
 sector: "Landscaping & garden design"
 location: "Cirencester, Gloucestershire"
@@ -62,6 +62,6 @@ They sent the progress photos they were already taking anyway. We turned them in
 
 ## Why it works
 
-A landscaper's whole sales pitch is "imagine what we could do with yours." The before-and-after does that argument for you — but only if it's framed, written up and put in front of the right people. One transformation, used properly, books the next one.
+A landscaper's whole sales pitch is "imagine what we could do with yours." The before-and-after does that argument for you — but only if it's framed, written up and put in front of the right people. This is that before-and-after, framed, written up and ready to send.
 
-*Fieldhouse Landscapes is a concept project created to show how we'd turn a real landscaper's transformations into content that books work.*
+*Fieldhouse Landscapes is a concept project created to show how we'd turn a real landscaper's transformations into content that shows the before-and-after.*

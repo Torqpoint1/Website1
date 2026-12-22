@@ -37,8 +37,8 @@ export default function WorkPage() {
             </h1>
             <p className={styles.pageIntro}>
               What one project becomes: the case study, the before-and-after set, the
-              posts and the Google update — for businesses of every kind across
-              Gloucestershire. A few below are concept pieces, built to show the standard.
+              posts and the Google update. These are concept projects. The businesses are
+              invented to show the standard of work.
             </p>
           </ScrollReveal>
         </div>
